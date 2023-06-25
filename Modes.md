@@ -17,3 +17,12 @@ BroadcastMode:
   # - TOAST => Player notification bar
   mode: "TOAST"
 ```
+
+> Mode **[DISCORD](https://github.com/fernanACM/BroadcastACM/blob/dd2d2507e905bdbc514914869ee66e656cc3d694/resources/broadcast.yml#L64C9-L64C9)**:
+```yml
+# Discord broadcast
+Discord:
+  Broadcast:
+    # Use "true" or "false" to enable/disable this option
+    enabled: false
+```
