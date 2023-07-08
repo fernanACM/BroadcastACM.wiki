@@ -1,3 +1,3 @@
-Welcome to the BroadcastACM wiki!
+## Welcome to the BroadcastACM wiki!
 
-> Here you can get all the information you need to understand the plugin.
+* Here you can get all the information you need to understand the plugin.
